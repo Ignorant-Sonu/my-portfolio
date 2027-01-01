@@ -1,0 +1,502 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Auchitya | Research Portfolio</title>
+
+    <meta name="description" content="Research portfolio of Auchitya Solanki, focused on Computer Vision, Deep Learning, Image Restoration and Remote Sensing.">
+    <meta name="author" content="Auchitya Solanki">
+
+    <!-- Google Font: Cinzel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* =================================
+           CUSTOM FONTS
+        ================================= */
+
+        @font-face {
+            font-family: "Mending Font";
+            src: url("fonts/Mending.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: "ITC Zapf Chancery";
+            src: url("fonts/ZapfChancery.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+
+
+        /* =================================
+           GLOBAL SETTINGS
+        ================================= */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+            background-color: #ffffff;
+            color: #292929;
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 40px 30px;
+        }
+
+
+        /* =================================
+           MAIN HEADING
+        ================================= */
+
+        h1 {
+            font-family: "Cinzel", serif;
+            font-size: 45px;
+            font-weight: 400;
+            color: #222222;
+            margin: 0 0 8px 0;
+            line-height: 1.3;
+        }
+
+        h2 {
+            font-family: "Cinzel", serif;
+            font-size: 21px;
+            font-weight: 400;
+            color: #333333;
+            margin: 35px 0 18px 0;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #dddddd;
+        }
+
+        p {
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+            font-size: 16px;
+            line-height: 1.75;
+            margin: 0 0 15px 0;
+        }
+
+
+        /* =================================
+           SUBTITLE
+        ================================= */
+
+        .subtitle {
+            font-family: "Book Antiqua", "Palatino Linotype", serif;
+            font-size: 17px;
+            color: #666666;
+            margin-bottom: 15px;
+        }
+
+
+        /* =================================
+           NAVIGATION
+        ================================= */
+
+        nav {
+            margin: 20px 0 35px 0;
+            padding: 12px 0;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        nav a {
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+            font-size: 15px;
+            font-weight: 400;
+            color: #333333;
+            text-decoration: none;
+            margin-right: 22px;
+            transition: color 0.2s ease;
+        }
+
+        nav a:hover {
+            color: #888888;
+        }
+
+
+        /* =================================
+           ABOUT SECTION
+        ================================= */
+
+        .about {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            margin: 35px 0 45px 0;
+        }
+
+        .about-content {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .about-content p {
+            text-align: justify;
+        }
+
+        .profile {
+            width: 190px;
+            height: 220px;
+            flex-shrink: 0;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 50%;
+            border: none;
+            outline: none;
+            box-shadow: none;
+        }
+
+
+        /* =================================
+           EXPERIENCE & PROJECTS
+        ================================= */
+
+        .item {
+            margin-bottom: 25px;
+        }
+
+        .item strong {
+            font-family: "ITC Zapf Chancery", serif;
+            font-size: 17px;
+            font-weight: 400;
+            color: #292929;
+        }
+
+        .details {
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+            font-size: 14px;
+            color: #777777;
+            margin-top: 5px;
+        }
+
+
+        /* =================================
+           LINKS & BUTTONS
+        ================================= */
+
+        a {
+            color: #444444;
+        }
+
+        a:hover {
+            color: #888888;
+        }
+
+        .cv-button {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 9px 18px;
+            border: 1px solid #555555;
+            color: #333333;
+            text-decoration: none;
+            font-size: 14px;
+            transition: all 0.2s ease;
+        }
+
+        .cv-button:hover {
+            background-color: #333333;
+            color: #ffffff;
+        }
+
+
+        /* =================================
+           CONTACT SECTION
+        ================================= */
+
+        #contact {
+            margin-top: 40px;
+            padding-bottom: 30px;
+        }
+
+
+        /* =================================
+           FOOTER
+        ================================= */
+
+        footer {
+            margin-top: 40px;
+            padding: 20px 0;
+            border-top: 1px solid #eeeeee;
+            text-align: center;
+            font-size: 13px;
+            color: #888888;
+        }
+
+
+        /* =================================
+           RESPONSIVE DESIGN
+        ================================= */
+
+        @media (max-width: 700px) {
+
+            .container {
+                padding: 25px 18px;
+            }
+
+            .about {
+                flex-direction: column;
+                align-items: center;
+                gap: 22px;
+                margin: 25px 0 35px 0;
+            }
+
+            .profile {
+                width: 190px;
+                height: 220px;
+                object-fit: cover;
+                object-position: center;
+                border-radius: 0;
+                border: none;
+                outline: none;
+                box-shadow: none;
+            }
+
+            .about-content p {
+                text-align: left;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            h2 {
+                font-size: 19px;
+                margin-top: 28px;
+            }
+
+            nav {
+                line-height: 2.2;
+            }
+
+            nav a {
+                margin-right: 14px;
+                font-size: 14px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header>
+        <h1>Auchitya Solanki</h1>
+
+        <p class="subtitle">
+            Researcher | Computer Engineer | Computer Vision | Deep Learning
+        </p>
+
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Research Projects</a>
+            <a href="#publications">Publications</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- ABOUT ME -->
+    <section class="about" id="about">
+
+        <img
+            src="profile_final2.png"
+            alt="Auchitya Solanki"
+            class="profile"
+        >
+
+        <div class="about-content">
+
+            <p>
+                I am a Computer Engineering graduate with an interest in research and technology, particularly in Computer Vision and Deep Learning. 
+                I have worked as a Research Intern at SAC, ISRO, where I worked on satellite image restoration. I have also worked on projects involving object detection and image analysis. 
+                I enjoy learning how things work, solving technical problems, and exploring new ideas. 
+                I am currently looking to build my knowledge and experience in research while working on problems that have practical applications.
+            </p>
+
+            <a href="CV.pdf" class="cv-button" download>
+                Download CV ↓
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+
+        <h2>Experience</h2>
+
+        <div class="item">
+
+            <strong>Research Intern @ Space Applications Centre (SAC), ISRO</strong>
+
+            <p class="details">
+                Ahmedabad, India | 2026
+            </p>
+
+            <p>
+                Worked on an efficient Dual-Path Restormer for
+                satellite image deblurring using Resourcesat-2A
+                LISS-3 multispectral imagery.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESEARCH PROJECTS -->
+    <section id="projects">
+
+        <h2>Research Projects</h2>
+
+        <div class="item">
+
+            <strong>
+                An Efficient Dual-Path Restormer for Satellite Image Deblurring
+            </strong>
+
+            <p>
+                Explored deep learning-based image restoration
+                techniques to reduce blur in satellite imagery.
+            </p>
+
+        </div>
+
+        <div class="item">
+
+            <strong>SensorShift-IR: Cross-Sensor Image Restoration</strong>
+
+            <p>
+                Contributed to literature review and benchmark
+                model selection for cross-sensor satellite
+                image restoration.
+            </p>
+
+        </div>
+
+        <div class="item">
+
+            <strong>PPE Detection using YOLO</strong>
+
+            <p>
+                Developed a computer vision system for detecting
+                safety helmets and vests in CCTV footage using YOLO.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PUBLICATIONS -->
+    <section id="publications">
+
+        <h2>Publications</h2>
+
+        <div class="item">
+
+            <strong>SensorShift-IR: A Multi-Sensor Benchmark for Cross-Sensor Generalization and Few-Shot Adaptation in Satellite Image Restoration</strong>
+
+            <div class="details">
+                GAIA Workshop | ECCV 2026
+            </div>
+
+            <p>
+                <a href="https://openreview.net/forum?id=I0mgOhImd6&referrer=%5Bthe%20profile%20of%20Auchitya%20Solanki%5D(%2Fprofile%3Fid%3D~Auchitya_Solanki1)"
+                target="_blank"
+                rel="noopener noreferrer">
+                    View Paper ↗
+                </a>
+            </p>
+
+        </div>        
+
+        <div class="item">
+
+            <strong>
+                High-Precision Gender Classification with YOLO11: Benchmarking Against CNN and R-CNN in Real-Time Applications
+            </strong>
+
+            <div class="details">
+                Grenze International Journal of Engineering | Scopus Indexed
+            </div>
+
+            <p>
+                <a href="https://thegrenze.com/abstract/journal/3749"
+                target="_blank"
+                rel="noopener noreferrer">
+                    View Publication ↗
+                </a>
+            </p>           
+
+
+        </div>
+
+
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <h2>Contact</h2>
+
+        <p>
+            Feel free to contact me regarding research,
+            collaborations and academic opportunities.
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:auchityasolanki@gmail.com">
+                auchityasolanki@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <a href="https://www.linkedin.com/in/dte-gecbh-com-auchitya/">LinkedIn</a>
+            &nbsp; | &nbsp;
+            <a href="https://scholar.google.com/citations?user=a07gWC8AAAAJ\&hl=en">Google Scholar</a>
+        </p>
+
+        <a href="CV.pdf" class="cv-button" download>
+            Download CV ↓
+        </a>
+
+    </section>
+
+
+    <footer>
+        © 2027 Auchitya Solanki. All rights reserved.
+    </footer>
+
+</div>
+
+</body>
+</html>
